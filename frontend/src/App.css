@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f1117;
+  color: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.section {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #2a2d35;
+  border-radius: 8px;
+}
+
+.section h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.5rem;
+  border-bottom: 1px solid #2a2d35;
+}
+
+th {
+  color: #9ca3af;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.btn-claim {
+  padding: 6px 16px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-claim:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-claim:hover:not(:disabled) {
+  background: #4338ca;
+}
+
+.error-banner {
+  background: #991b1b;
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.error-banner button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 0 0.25rem;
+}
+
+.loading {
+  color: #9ca3af;
+  padding: 1rem 0;
+}
+
+.empty-state {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.claim-status {
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.claim-status.signing,
+.claim-status.authorizing,
+.claim-status.claiming {
+  background: #1e3a5f;
+  color: #93c5fd;
+}
+
+.claim-status.success {
+  background: #14532d;
+  color: #86efac;
+}
+
+.claim-status.error {
+  background: #7f1d1d;
+  color: #fca5a5;
+}
+
+.connect-prompt {
+  text-align: center;
+  padding: 3rem;
+  color: #6b7280;
+}
+
+.wallet-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
